@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29">
+        <animate attributeName="stop-color" values="#0f0c29;#1a0b3d;#0b1f3d;#0f0c29" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#302b63">
+        <animate attributeName="stop-color" values="#302b63;#5b1a6e;#16406e;#302b63" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#24243e">
+        <animate attributeName="stop-color" values="#24243e;#3a1c5a;#10284a;#24243e" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5ff">
+        <animate attributeName="stop-color" values="#00f5ff;#ff00cc;#ffe600;#00f5ff" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#ff00cc">
+        <animate attributeName="stop-color" values="#ff00cc;#ffe600;#00f5ff;#ff00cc" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ffe600">
+        <animate attributeName="stop-color" values="#ffe600;#00f5ff;#ff00cc;#ffe600" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="320" rx="24" fill="url(#bg)"/>
+
+  <!-- floating particles -->
+  <g fill="#ffffff" opacity="0.7">
+    <circle cx="80" cy="260" r="3"><animate attributeName="cy" values="260;40;260" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="60" r="2"><animate attributeName="cy" values="60;280;60" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="380" cy="270" r="4"><animate attributeName="cy" values="270;30;270" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="50" r="3"><animate attributeName="cy" values="50;290;50" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="250" r="2"><animate attributeName="cy" values="250;40;250" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="920" cy="70" r="4"><animate attributeName="cy" values="70;270;70" dur="10s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- glowing border -->
+  <rect x="6" y="6" width="988" height="308" rx="20" fill="none" stroke="url(#txt)" stroke-width="3" opacity="0.9">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- main title -->
+  <text x="500" y="185" text-anchor="middle" font-family="Impact, 'Arial Black', Arial, sans-serif" font-size="150" font-weight="900" letter-spacing="6" fill="url(#txt)" filter="url(#glow)">
+    CM ON TOP
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="2.5s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- subtitle -->
+  <text x="500" y="250" text-anchor="middle" font-family="'Courier New', monospace" font-size="26" fill="#ffffff" letter-spacing="8">
+    MR.CHAMOD  •  DEVELOPER
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+  </text>
+</svg>
